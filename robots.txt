@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-b9369d458f.hte22.cn/sitemap.xml

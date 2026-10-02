@@ -1,0 +1,124 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "8e38a897e2bdb375d538cd7a",
+  "owner": "pgsufnfvt",
+  "repo": "page-d11f772188cd5687adb05aec",
+  "title": "巨浪(JulangCloud)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d11f772188cd5687adb05aec",
+      "a": "巨浪(JulangCloud)",
+      "b": "",
+      "entity": "巨浪(JulangCloud)",
+      "brand": "巨浪(JulangCloud)",
+      "separator": "",
+      "path": "index.html",
+      "hash": "77acb9e4da472c35b36ba8b3243e9d394dcd44b982d47e12a9dcbcf00a9917f7",
+      "content": {
+        "keyword1": "巨浪(JulangCloud)",
+        "keyword2": "",
+        "primary_entity": "巨浪(JulangCloud)",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "巨浪(JulangCloud)是面向个人与团队的网络加速服务官网，提供机场订阅、多端客户端下载与稳定VPN梯子方案，覆盖流媒体解锁、办公与游戏加速场景。",
+          "AI_DESCRIPTION": "巨浪(JulangCloud)是面向个人与团队的网络加速服务官网，提供机场订阅、多端客户端下载与稳定VPN梯子方案，覆盖流媒体解锁、办公与游戏加速场景。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>*{box-sizing:border-box}html,body{margin:0;padding:0}body{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"PingFang SC\",\"Hiragino Sans GB\",\"Noto Sans SC\",\"Microsoft YaHei\",sans-serif;background:#f3f0f7;color:#1c1730;line-height:1.7;font-size:16px}a{color:#5b2d9c;text-decoration:none}header{background:#3b1f63;color:#f7f3ff}header .inner,footer .inner,.inner{max-width:960px;margin:0 auto;padding:14px 16px}.brandbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}.brand{font-weight:700;font-size:1.2rem;color:#ffffff}.nav{display:flex;flex-wrap:wrap;gap:10px 14px}.nav a{color:#e4d8f7;font-size:0.95rem}main{max-width:960px;margin:0 auto;padding:8px 16px 32px}h1{font-size:1.7rem;line-height:1.35;color:#32184f;margin:22px 0 10px}h2{font-size:1.32rem;color:#432066;margin:30px 0 12px;padding-left:10px;border-left:4px solid #7a4bb8}h3{font-size:1.08rem;color:#3b1f63;margin:16px 0 8px}p,li{font-size:1rem}.lead{background:#ffffff;border:1px solid #ddd4ea;border-radius:10px;padding:16px 18px;margin:12px 0}.plans{display:flex;flex-direction:column;gap:14px}.plan{background:#ffffff;border:1px solid #d8cfe6;border-radius:12px;padding:18px}.plan.featured{border:2px solid #6e3fb0;background:#faf6ff}.badge{display:inline-block;background:#6e3fb0;color:#fff;font-size:0.78rem;padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:middle}.price{font-size:1.45rem;font-weight:700;color:#5b2d9c;margin:6px 0}.subprice{color:#5c5470;font-size:0.92rem;margin-bottom:8px}.features{margin:0;padding-left:18px}.step{background:#ffffff;border-radius:10px;padding:14px 16px;margin:10px 0;border-left:4px solid #7a4bb8}.scene{background:#ffffff;border:1px solid #ddd4ea;border-radius:10px;padding:14px 16px;margin:10px 0}details{background:#ffffff;border:1px solid #ddd4ea;border-radius:8px;padding:8px 12px;margin:8px 0}summary{font-weight:600;color:#3b1f63}footer{background:#241536;color:#d8cfe8;margin-top:28px;font-size:0.92rem}footer a{color:#cbb6ea}footer h2{color:#efe7fb;border-left-color:#b089e0}.adbox{background:#efe8f8;color:#2c2140;border-radius:8px;padding:12px 14px;margin:10px 0}.links{display:flex;flex-wrap:wrap;gap:8px 14px;padding:0;margin:8px 0;list-style:none}.muted{color:#6a627c;font-size:0.9rem}@media (min-width:760px){.plans{flex-direction:row;align-items:stretch}.plan{flex:1}h1{font-size:2rem}}</style><header><div class=\"inner brandbar\"><a class=\"brand\" href=\"#\">巨浪(JulangCloud)</a><nav class=\"nav\"><a href=\"#intro\">简介</a><a href=\"#plans\">套餐对比</a><a href=\"#scenes\">使用场景</a><a href=\"#guide\">操作说明</a><a href=\"#download\">官方下载</a><a href=\"#faq\">常见问题</a></nav></div></header><main><h1>巨浪(JulangCloud)</h1><p class=\"lead\" id=\"intro\">巨浪(JulangCloud)官方网站面向需要稳定跨境访问的用户，提供机场订阅、VPN梯子与网络加速服务。本站说明套餐差异、客户端下载方式与日常使用步骤，帮助个人与团队以清晰路径完成开通、导入与连接。</p><h2>品牌简介</h2><p>巨浪(JulangCloud)定位为可长期使用的网络加速服务。线路侧覆盖常规节点与部分 IPLC 专线，应用侧强调多端客户端兼容与订阅一键导入。基础版适合轻度浏览与日常解锁，旗舰版强化流媒体与游戏加速，团队版面向多设备与定制路由需求。请通过本官网核对套餐与下载指引，避免使用来源不明的仿冒页面。</p><p>服务能力包括按月流量配额、同时在线设备数量、流媒体解锁范围以及工单响应优先级。节点池会随线路质量调整，用户在客户端中按延迟与用途选择即可。巨浪(JulangCloud)不将评分或用户评论作为本页展示内容，以下信息以套餐条款与操作流程为主。</p><h2 id=\"plans\">套餐对比</h2><p>以下为当前官方套餐对照。价格按月展示，并给出按年付优惠说明。旗舰版在流量、设备数与专线优化上更为均衡，适合大多数需要稳定加速器体验的用户。</p><div class=\"plans\"><article class=\"plan\"><h3>基础版</h3><p class=\"price\">¥15/月</p><p class=\"subprice\">按年付仅需 ¥150/年</p><ul class=\"features\"><li>每月 100GB 极速流量</li><li>支持 3 台设备同时在线</li><li>解锁基础流媒体</li><li>普通线路节点池</li></ul></article><article class=\"plan featured\"><h3>旗舰版 <span class=\"badge\">重点推荐</span></h3><p class=\"price\">¥35/月</p><p class=\"subprice\">按年付仅需 ¥350/年</p><ul class=\"features\"><li>每月 300GB 极速流量</li><li>支持 5 台设备同时在线</li><li>全节点原生流媒体解锁</li><li>IPLC 专线游戏加速优化</li><li>7x24 优先工单支持</li></ul></article><article class=\"plan\"><h3>团队版</h3><p class=\"price\">¥85/月</p><p class=\"subprice\">按年付仅需 ¥850/年</p><ul class=\"features\"><li>每月 1000GB 极速流量</li><li>支持 20 台设备同时在线</li><li>VIP 专属高带宽节点</li><li>支持企业定制路由</li><li>专属客户经理服务</li></ul></article></div><p class=\"muted\">开通后将获得专属订阅地址，可在 Clash、Shadowrocket、Surge、Stash 及系统级客户端中导入。流量按自然月或套餐周期重置，具体以账户面板显示为准。</p><h2 id=\"scenes\">使用场景</h2><div class=\"scene\"><h3>跨境办公与远程协作</h3><p>访问海外文档、代码仓库与会议系统时，选择延迟较低的香港、新加坡或日本节点，可减少握手失败与页面长时间转圈。团队版支持更多终端同时在线，适合工作室共用一条机场订阅。</p></div><div class=\"scene\"><h3>流媒体与内容解锁</h3><p>旗舰版强调全节点原生流媒体解锁，适合点播、直播与字幕资源站点。基础版覆盖常见内容库，若需要更完整地区库与稳定 4K 播放，建议对比旗舰版线路。</p></div><div class=\"scene\"><h3>游戏加速与低抖动线路</h3><p>对延迟敏感的对战与登录流程，可使用 IPLC 专线优化节点。旗舰版将游戏加速作为明确能力，避免把游戏流量全部走拥挤的普通线路。</p></div><div class=\"scene\"><h3>学习科研与资料检索</h3><p>查阅论文、课程平台与开发者文档时，网络加速主要解决超时与验证码反复出现。按需分流国内直连、跨境走代理，能兼顾速度与稳定性。</p></div><h2 id=\"guide\">操作说明</h2><p>巨浪(JulangCloud)采用「订阅 + 客户端」模式。下面按纵向步骤说明从选套餐到成功连接的过程，无需额外插件脚本。</p><div class=\"step\"><h3>步骤一：对照需求选择套餐</h3><p>先估算每月流量、同时在线设备数，以及是否需要原生流媒体与游戏专线。轻度使用看基础版，日常影音与加速器体验看旗舰版，多成员或企业路由看团队版。</p></div><div class=\"step\"><h3>步骤二：在官方渠道完成开通</h3><p>通过巨浪(JulangCloud)官网账户中心下单。开通成功后，面板会给出通用订阅链接或各客户端一键导入地址。请妥善保存，不要把订阅链接公开发布。</p></div><div class=\"step\"><h3>步骤三：下载对应客户端</h3><p>Windows 与 macOS 可使用 Clash 系或系统代理客户端；Android 可使用兼容订阅的加速器应用；iOS 常用 Shadowrocket、Stash 等。下载入口见本页「官方下载」章节，仅从官网或受信任商店获取安装包。</p></div><div class=\"step\"><h3>步骤四：导入机场订阅</h3><p>在客户端选择「从 URL 导入」或「订阅管理」，粘贴面板中的订阅地址并更新节点列表。建议开启定时更新，以免线路调整后仍使用旧配置。</p></div><div class=\"step\"><h3>步骤五：选择节点并开启连接</h3><p>按延迟测试结果挑选节点，浏览类可选综合线路，流媒体选择解锁标识节点，游戏选择 IPLC 或低抖动专线。连接成功后访问目标站点验证，再把常用规则保存为配置。</p></div><h2 id=\"download\">客户端下载与官网指引</h2><p>巨浪(JulangCloud)官方下载以多端兼容为目标，不绑定单一封闭程序。推荐组合如下：桌面端使用 Clash Meta / Mihomo 内核客户端导入订阅；移动端按系统选择可更新订阅的应用。安装完成后只导入本站账户内的订阅地址，即可同步节点与分流规则。</p><ul><li>Windows / macOS：Clash 系客户端，导入订阅后开启系统代理或 TUN 模式。</li><li>Android：兼容 Clash 或 HTTP 订阅的加速器，注意省电策略不要杀掉后台。</li><li>iOS / iPadOS：使用支持 SSR/V2/Clash 订阅的商店应用，按说明粘贴链接。</li><li>路由器 / 软路由：团队版可配合定制路由，将订阅写入旁路网关。</li></ul><p>若安装包校验失败或订阅无法更新，优先回到本官网核对版本说明，而不是搜索引擎中的第三方镜像。官方网站域名以账户通知与本页 canonical 为准。</p><h2>线路与加速说明</h2><p>普通线路节点池覆盖常见亚太与北美入口，适合网页、消息与轻量下载。旗舰版与团队版提供更高带宽与 IPLC 游戏优化，减少绕路带来的抖动。实际速度受本地宽带、时段与目标站点限制，客户端内延迟测试仅作相对参考。合理分流（国内直连、跨境代理）比把全部流量送入同一节点更稳定。</p><h2 id=\"faq\">常见问题</h2><details><summary>巨浪(JulangCloud)是机场订阅还是单独的 VPN 软件？</summary><p>巨浪(JulangCloud)以机场订阅为核心，把节点、流量与解锁能力放在账户里，再通过各类客户端连接。它承担 VPN 梯子与网络加速的作用，但安装包来自通用客户端生态，而不是强制单一闭源程序。这样便于在电脑、手机和路由器用同一份订阅。</p></details><details><summary>如何完成客户端下载并第一次连上？</summary><p>先在官网开通套餐拿到订阅地址，再按设备下载对应客户端。打开客户端后选择从 URL 更新，粘贴订阅、等待节点出现，选一个延迟较低的节点开启系统代理。浏览器能打开目标站点即表示加速器工作正常。若失败，检查系统时间、订阅是否过期以及是否误开了冲突的其他代理。</p></details><details><summary>三个套餐该怎么选，会不会重复购买？</summary><p>以设备数和流量为主：3 台设备且轻度使用选基础版；5 台设备并需要完整流媒体与游戏专线选旗舰版；超过 5 台或需要定制路由选团队版。同一账户升级套餐即可，不必并行开通多个同档位订阅。年付只是结算周期优惠，不影响客户端导入方式。</p></details><details><summary>是否支持流媒体解锁和游戏加速？</summary><p>基础版提供基础流媒体解锁，适合常见内容站。旗舰版标注全节点原生流媒体解锁，并包含 IPLC 专线游戏加速优化。若主要用途是观影或对战，直接对比旗舰版比叠加多个基础版更有效。具体可播平台会随版权策略变化，以客户端内节点标签为准。</p></details><details><summary>流量用尽或设备超限会怎样？</summary><p>流量达到当月配额后，新连接可能被限速或暂停，待周期重置或升级套餐后恢复。超过同时在线设备数时，新设备认证会失败，需要在面板下线闲置终端。建议在客户端关闭「全局」中不必要的大文件下载，把更新与云盘流量留在直连。</p></details><details><summary>本站是否为巨浪(JulangCloud)官方网站？</summary><p>本页为巨浪(JulangCloud)官方网站内容页，用于公布套餐、操作说明与客户端下载路径。请核对本页标题、品牌写法与账户通知中的域名。不要向陌生人发送订阅链接，也不要在非官方页面填写账户密码。</p></details><h2>服务边界与使用建议</h2><p>请遵守所在地区与目标网站的使用条款，将网络加速用于正当的办公、学习与信息获取。公共 Wi-Fi 下建议始终开启客户端加密通道。企业场景使用团队版时，由客户经理协助划分分流规则，避免把内网地址误送至境外节点。</p><section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main><footer><div class=\"inner\"><h2>站点地图</h2><ul class=\"links\"><li><a href=\"#intro\">品牌简介</a></li><li><a href=\"#plans\">套餐对比</a></li><li><a href=\"#scenes\">使用场景</a></li><li><a href=\"#guide\">操作说明</a></li><li><a href=\"#download\">官方下载</a></li><li><a href=\"#faq\">常见问题</a></li></ul><h2>广告合作</h2><div class=\"adbox\">巨浪(JulangCloud)官方网站可提供文字合作位，面向云主机、跨境协作与安全办公类信息服务。合作内容以文字链形式展示，不加载外部脚本或追踪代码。</div><h2>友情链接</h2><ul class=\"links\"><li><a href=\"#\">网络工具导航</a></li><li><a href=\"#\">多端代理客户端说明</a></li><li><a href=\"#\">分流规则入门</a></li><li><a href=\"#\">企业远程办公指南</a></li></ul><p class=\"muted\">© 巨浪(JulangCloud) 官方网站 · 机场订阅与客户端下载说明 · <a href=\"#\">https://www.julangcloud.com/</a></p></div></footer>",
+          "hash": "8a44c2e5ba1a881ebcba258fde5391c91a2b15bc4d1bc8549ad83498980d7e67",
+          "seo": {
+            "title": "巨浪(JulangCloud)官网 | 机场订阅与VPN网络加速客户端下载",
+            "keywords": "巨浪,JulangCloud,巨浪官网,JulangCloud机场,机场订阅,VPN梯子,网络加速,加速器,客户端下载,官方下载",
+            "description": "巨浪(JulangCloud)是面向个人与团队的网络加速服务官网，提供机场订阅、多端客户端下载与稳定VPN梯子方案，覆盖流媒体解锁、办公与游戏加速场景。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hte22.cn",
+    "host": "p-b9369d458f.hte22.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [
+    {
+      "host": "hte22.cn",
+      "url": "https://hte22.cn/",
+      "label": "Godetia",
+      "apex": "hte22.cn",
+      "kind": null,
+      "identity": "hjvpjsxb/page-b50350befcb288e9a1cd9923"
+    },
+    {
+      "host": "cjypgjj.cn",
+      "url": "https://cjypgjj.cn/",
+      "label": "巨浪(JulangCloud)",
+      "apex": "cjypgjj.cn",
+      "kind": null,
+      "identity": "kbhmnhxuf/page-09c33564e2c3531c887ba448"
+    },
+    {
+      "host": "machongjob.cn",
+      "url": "https://machongjob.cn/",
+      "label": "巨浪(JulangCloud)",
+      "apex": "machongjob.cn",
+      "kind": null,
+      "identity": "wtbgvfamc/page-df3eb6514220796b5b192bbd"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "1de72d5a0c9bdc7a28796e793df763a9e0d4c1b023e769cc8b23f881119dc092",
+    "sitemap.xml": "2e898cf2a6381c9cc29f116678e59e9bce24552a69049e27e6405a91025f9b4c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "d0c1b5561e6df927bd3cfc8bb6c7c683112073aae9438fab8faec74c0b705b4f",
+    "robots.txt": "8d4fbddd826198f665b7bfe6639c2c64905bfa0184019cf39971442677c834b2",
+    "6a76eb0186856f82c65fde5faf5226d5.txt": "9e2c30b8b0cc29ad4f1c24ae9decd2502277af6569fc06e5bce2fff344222b27"
+  },
+  "revision": "5fa86ef4fd633da462b4f7e124ef195d394b82f0a161cc7de86519107493fa71"
+}
